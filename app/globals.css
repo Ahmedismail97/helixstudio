@@ -31,6 +31,36 @@ body {
   overflow-x: hidden;
 }
 
+/* ── Site-wide horizontal gutter ── */
+.site-px {
+  padding-left: 1.25rem;  /* 20px  mobile  */
+  padding-right: 1.25rem;
+}
+@media (min-width: 640px) {
+  .site-px {
+    padding-left: 3rem;   /* 48px  tablet  */
+    padding-right: 3rem;
+  }
+}
+@media (min-width: 1024px) {
+  .site-px {
+    padding-left: 5rem;   /* 80px  desktop */
+    padding-right: 5rem;
+  }
+}
+@media (min-width: 1440px) {
+  .site-px {
+    padding-left: 7.5rem; /* 120px large   */
+    padding-right: 7.5rem;
+  }
+}
+
+/* left-only variant for absolutely-positioned elements */
+.site-px-left { left: 1.25rem; }
+@media (min-width: 640px)  { .site-px-left { left: 3rem;   } }
+@media (min-width: 1024px) { .site-px-left { left: 5rem;   } }
+@media (min-width: 1440px) { .site-px-left { left: 7.5rem; } }
+
 /* ── Preloader ── */
 .preloader {
   position: fixed;

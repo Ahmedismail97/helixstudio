@@ -76,7 +76,7 @@ export default function Hero() {
   return (
     <section
       ref={sectionRef}
-      className="relative min-h-screen flex flex-col justify-end bg-bg overflow-hidden pb-16 sm:pb-24 px-5 sm:px-10 lg:px-16 xl:px-24"
+      className="relative min-h-screen flex flex-col justify-end bg-bg overflow-hidden pb-16 sm:pb-24 site-px"
     >
       {/* Background orbs */}
       <div
@@ -101,7 +101,7 @@ export default function Hero() {
       />
 
       {/* Top meta row */}
-      <div className="absolute top-20 left-5 sm:left-10 lg:left-16 xl:left-24 flex items-center gap-6">
+      <div className="absolute top-20 site-px-left flex items-center gap-6">
         <span className="text-muted text-[10px] tracking-[0.25em] uppercase font-mono">
           Est. 2016
         </span>

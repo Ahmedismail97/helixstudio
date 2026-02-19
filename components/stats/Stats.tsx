@@ -56,7 +56,7 @@ export default function Stats() {
   }, [])
 
   return (
-    <section ref={sectionRef} className="bg-surface py-24 px-5 sm:px-10 lg:px-16 xl:px-24">
+    <section ref={sectionRef} className="bg-surface py-24 site-px">
       <div className="max-w-7xl mx-auto">
         {/* Eyebrow */}
         <div className="flex items-center gap-4 mb-16">

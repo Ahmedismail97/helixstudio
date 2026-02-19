@@ -61,7 +61,7 @@ export default function Services() {
 
   return (
     <div ref={sectionRef} id="services" className="h-screen bg-bg overflow-hidden">
-      <div className="h-full flex flex-col px-5 sm:px-10 lg:px-16 xl:px-24 py-16">
+      <div className="h-full flex flex-col site-px py-16">
         <div className="max-w-7xl mx-auto w-full flex flex-col flex-1 min-h-0">
         {/* Header */}
         <div className="flex items-end justify-between mb-12">

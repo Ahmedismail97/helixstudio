@@ -63,7 +63,7 @@ export default function Footer() {
   }, [])
 
   return (
-    <footer ref={footerRef} className="bg-yellow text-bg px-5 sm:px-10 lg:px-16 xl:px-24 pt-16 pb-8">
+    <footer ref={footerRef} className="bg-yellow text-bg site-px pt-16 pb-8">
       <div className="max-w-7xl mx-auto">
         {/* Top row */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-12 pb-16 border-b border-bg/20">

@@ -35,7 +35,7 @@ export default function Team() {
   }, [])
 
   return (
-    <section id="team" ref={sectionRef} className="bg-bg py-24 px-5 sm:px-10 lg:px-16 xl:px-24">
+    <section id="team" ref={sectionRef} className="bg-bg py-24 site-px">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="flex items-end justify-between mb-16">

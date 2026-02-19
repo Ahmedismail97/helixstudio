@@ -65,7 +65,7 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" ref={sectionRef} className="bg-bg py-24 px-5 sm:px-10 lg:px-16 xl:px-24">
+    <section id="contact" ref={sectionRef} className="bg-bg py-24 site-px">
       <div className="max-w-7xl mx-auto">
         <div className="grid lg:grid-cols-2 gap-16 lg:gap-24 items-start">
           {/* Left */}

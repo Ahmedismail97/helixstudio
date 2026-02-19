@@ -45,7 +45,7 @@ export default function Navbar() {
 
   return (
     <>
-      <nav className="fixed top-0 left-0 right-0 z-40 flex items-center justify-between px-5 sm:px-10 lg:px-16 xl:px-24 h-16 mix-blend-difference">
+      <nav className="fixed top-0 left-0 right-0 z-40 flex items-center justify-between site-px h-16 mix-blend-difference">
         <a href="#" className="text-sm font-black tracking-[0.2em] uppercase text-text">
           Helix<span className="text-yellow">Studio</span>
         </a>
@@ -60,7 +60,7 @@ export default function Navbar() {
       {/* Full-screen overlay */}
       <div
         ref={overlayRef}
-        className="fixed inset-0 z-50 bg-yellow flex flex-col justify-between px-5 sm:px-10 lg:px-16 xl:px-24 py-10"
+        className="fixed inset-0 z-50 bg-yellow flex flex-col justify-between site-px py-10"
         style={{ clipPath: 'inset(0% 0% 100% 0%)' }}
         aria-hidden={!menuOpen}
       >
