@@ -42,7 +42,7 @@ export default function WorkShowcase() {
   return (
     <section id="work" ref={sectionRef} className="overflow-hidden bg-bg">
       {/* Section header — visible above the pinned viewport */}
-      <div className="flex items-end justify-between site-px pt-20 pb-8">
+      <div className="flex items-end justify-between site-px pt-28 pb-10">
         <div>
           <span className="text-yellow text-[10px] tracking-[0.3em] uppercase font-mono font-bold">
             Selected Work

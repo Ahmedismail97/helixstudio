@@ -11,16 +11,10 @@
   --font-mono: var(--font-space-mono);
 }
 
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
 html {
   overflow-x: hidden;
+  /* Offset anchor-linked sections below the fixed 64px navbar */
+  scroll-padding-top: 4rem;
 }
 
 body {
@@ -29,6 +23,12 @@ body {
   font-family: var(--font-space-grotesk), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+}
+
+/* Ensure every anchor target clears the fixed navbar */
+section[id],
+div[id] {
+  scroll-margin-top: 4rem;
 }
 
 /* ── Site-wide horizontal gutter ── */
